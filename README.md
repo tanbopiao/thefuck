@@ -580,3 +580,7 @@ The [tanbopiao preservation network](https://github.com/tanbopiao) — maintaine
 
 **What license does it use?**
 The upstream license is preserved as-is (see LICENSE).
+
+---
+
+> **Agent 一键接入**：本仓为 nvbn/thefuck 的协作 fork，产品能力与接入方法以上游官方文档为准；本仓协作口径见 [AGENTS.md](AGENTS.md)，证据口径见 [docs/EVIDENCE.md](docs/EVIDENCE.md)。
